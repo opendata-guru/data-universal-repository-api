@@ -3,10 +3,10 @@ psd5,seVwg,https://www.data.gov.cy,https://www.data.gov.cy/api/3/action/group_li
 pJO2,sWpkw,https://data.gov.cz,https://data.gov.cz/api/v1/solr/info,2023-09-21
 pNjH,s3t18,https://datos.gob.es,https://datos.gob.es/en/catalogo,2023-09-19
 p000,sYyj9,https://data.europa.eu,https://data.europa.eu/api/hub/search/,2024-04-17
-pNlz,svqVB,https://www.avoindata.fi/data/fi,https://www.avoindata.fi/data/fi/api/3/action/organization_list,2023-12-22
+pNlz,svqVB,https://avoindata.suomi.fi,https://avoindata.suomi.fi/data/fi/api/3/action/organization_list,2026-02-01
 pwQv,sElCD,https://www.data.gouv.fr/api/1/activity,https://www.data.gouv.fr/api/1/activity,2023-09-19
 pFzk,svqE0,https://ckan.publishing.service.gov.uk,https://ckan.publishing.service.gov.uk/api/3/action/organization_list,2023-09-19
-pxEA,sec31,https://repository.data.gov.gr,https://repository.data.gov.gr/api/3/action/organization_list,2023-09-19
+pxEA,sec31,https://data.gov.gr,https://data.gov.gr/api/v1,2026-02-01
 pSU6,s19wW,https://data.gov.hr/ckan,https://data.gov.hr/ckan/api/3/action/organization_list,2023-12-22
 pHbA,suWbo,https://data.gov.ie,https://data.gov.ie/api/3/action/organization_list,2023-09-19
 pwyt,sydV9,https://opingogn.is,https://opingogn.is/api/3/action/organization_list,2024-01-03
@@ -20,7 +20,7 @@ p1tT,sw7it,https://admin.dataportal.se,https://admin.dataportal.se/store/,2023-0
 poLl,sW9pC,https://data.gov.ua,https://data.gov.ua/api/3/action/organization_list,2023-09-19
 pQeY,smZ1A,https://ckan.govdata.de,https://ckan.govdata.de/api/3/action/organization_list,2023-04-18
 pBwZ,sQt03,https://geoportal.de,https://geoportal.de,2023-04-18
-pPaA,sXbdR,https://www.data.gv.at/katalog,https://www.data.gv.at/katalog/api/3/action/organization_list,2023-11-10
+pPaA,sXbdR,https://www.data.gv.at,https://www.data.gv.at/api/hub/search,2026-02-01
 pQd8,shkup,https://www.opendataportal.at/katalog,https://www.opendataportal.at/katalog/api/3/action/organization_list,2023-11-10
 ptfz,skcG3,https://ckan.opendata.swiss,https://ckan.opendata.swiss/api/3/action/organization_list,2023-06-16
 pM2C,sm96K,https://data.stadt-zuerich.ch,https://data.stadt-zuerich.ch/api/3/action/organization_list,2023-07-13
@@ -55,7 +55,7 @@ pTqe,sbDWe,https://opendata-duisburg.de,https://opendata-duisburg.de/api/3/actio
 pjYb,sBK7u,https://opendata.duesseldorf.de,https://opendata.duesseldorf.de/api/3/action/group_list,2023-12-03
 pdGD,sxYAM,https://opendata-esridech.hub.arcgis.com,https://opendata-esridech.hub.arcgis.com/,2023-11-10
 plBA,syLhj,https://opendata.essen.de,https://opendata.essen.de/api/3/action/group_list,2023-08-19
-pi36,s4Urw,https://offenedaten.frankfurt.de,https://offenedaten.frankfurt.de/api/3/action/organization_list,2023-12-15
+pi36,s4Urw,https://offenedaten.frankfurt.de,https://offenedaten.frankfurt.de/dcat/catalog.rdf,2025-04-10
 pYVD,sJBi0,https://fritz.freiburg.de/duva2dcat/,https://fritz.freiburg.de/duva2dcat/,2023-11-04
 p0Iq,sGVQD,https://gelsenkirchen.opendata.ruhr,https://gelsenkirchen.opendata.ruhr/api/3/action/organization_list,2024-04-15
 pn6R,sru6J,https://www.geoportal-bw.de/,https://www.geoportal-bw.de/,2023-11-10
@@ -71,7 +71,7 @@ po7t,sWZuy,https://opendata.leipzig.de,https://opendata.leipzig.de/api/3/action/
 piT7,s4n8O,https://daten.digitale-mrn.de,https://daten.digitale-mrn.de/api/3/action/organization_list,2023-12-03
 pywU,sdYAN,https://stadt-mittenwalde.opendata.arcgis.com,https://stadt-mittenwalde.opendata.arcgis.com/,2023-12-15
 pFz8,s39T4,https://www.mobidata-bw.de,https://www.mobidata-bw.de/api/3/action/organization_list,2023-08-10
-pESZ,sqheE,https://geo.muelheim-ruhr.de,https://geo.muelheim-ruhr.de/api/3/action/organization_list,2023-11-10
+pESZ,sqheE,https://geo.muelheim-ruhr.de,https://geo.muelheim-ruhr.de/api,2026-02-01
 pBTP,s4LZR,https://opendata.muenchen.de,https://opendata.muenchen.de/api/3/action/organization_list,2023-12-15
 pn50,s907x,https://opendata.stadt-muenster.de,https://opendata.stadt-muenster.de/api/3/action/group_list,2023-12-03
 pzu0,sPkGA,https://www.offenesdatenportal.de,https://www.offenesdatenportal.de/api/3/action/organization_list,2023-02-05
@@ -111,3 +111,8 @@ pCG3,s3hgJ,https://piveau.offene.daten-brandenburg.de,https://piveau.offene.date
 pwuS,s3hgJ,https://piveau.offene.daten-brandenburg.de/api/sparql,https://piveau.offene.daten-brandenburg.de/api/sparql,2025-01-02
 pXdy,sO6Gl,https://mvp.umwelt.info/,https://mvp.umwelt.info/,2025-01-08
 pXSc,sm4xC,https://data.gov.il,https://data.gov.il/api/3/action/organization_list,2025-02-03
+pt8l,s7Obo,https://geoportal.goettingen.de/smartfinder-sdi/,https://geoportal.goettingen.de/smartfinder-sdi/,2025-04-09
+pUXf,smFJI,https://opendata.hessen.de,https://opendata.hessen.de/api/3/action/organization_list,2025-06-02
+pPI9,spKE9,https://data.gr.ch/api/explore/v2.1,https://data.gr.ch,2025-06-26
+p2xH,sVnht,https://offenedaten.offenbach.de,https://offenedaten.offenbach.de/api/3/action/group_list,2025-11-21
+pSIF,svqVB,https://avoindata.suomi.fi/data/en_GB/sparql,https://avoindata.suomi.fi/data/en_GB/sparql,2026-02-01

@@ -46,10 +46,7 @@
 		exit;
 	}
 
-	if ('Piveau' === $link->system) {
-		include 'live-suppliers/live-suppliers-piveau.php';
-		liveSuppliersPiveau($link->url, $pid);
-	} else if ('ArcGIS' === $link->system) {
+	if ('ArcGIS' === $link->system) {
 		include 'live-suppliers/live-suppliers-arcgis.php';
 		liveSuppliersArcGIS($link->url, $pid);
 	} else if ('datenadler' === $link->system) {

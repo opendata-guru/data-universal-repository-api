@@ -1,5 +1,7 @@
 <?php
-	function liveSystemPiveau($url) {
+	function systems($url) {
+		$PIVEAU_HOST_SEARCH_PIVEAU_ALT = 'piveau-search.';
+		$PIVEAU_HOST_REPO_PIVEAU_ALT = 'piveau-repo.';
 		$PIVEAU_HOST_SEARCH_PIVEAU = 'search.piveau.';
 		$PIVEAU_HOST_REPO_PIVEAU = 'repo.piveau.';
 		$PIVEAU_HOST_UI_PIVEAU = 'ui.piveau.';
@@ -15,8 +17,7 @@
 		$host = '';
 
 		function getVersion($path) {
-//			$yaml = file_get_contents($path);
-			$yaml = get_contents($path);
+			$yaml = get_contents_30sec($path);
 
 			if ($yaml) {
 				$lines = preg_split("/\r\n|\n|\r/", $yaml);
@@ -44,6 +45,14 @@
     		$host = substr($link['host'], strlen($PIVEAU_HOST_SEARCH_PIVEAU));
 		} else if (str_starts_with($link['host'], $PIVEAU_HOST_UI_PIVEAU)) {
     		$host = substr($link['host'], strlen($PIVEAU_HOST_UI_PIVEAU));
+		} else if (str_starts_with($link['host'], $PIVEAU_HOST_SEARCH_PIVEAU_ALT)) {
+    		$host = substr($link['host'], strlen($PIVEAU_HOST_SEARCH_PIVEAU_ALT));
+			$PIVEAU_HOST_SEARCH_PIVEAU = $PIVEAU_HOST_SEARCH_PIVEAU_ALT;
+			$PIVEAU_HOST_REPO_PIVEAU = $PIVEAU_HOST_REPO_PIVEAU_ALT;
+		} else if (str_starts_with($link['host'], $PIVEAU_HOST_REPO_PIVEAU_ALT)) {
+    		$host = substr($link['host'], strlen($PIVEAU_HOST_REPO_PIVEAU_ALT));
+			$PIVEAU_HOST_SEARCH_PIVEAU = $PIVEAU_HOST_SEARCH_PIVEAU_ALT;
+			$PIVEAU_HOST_REPO_PIVEAU = $PIVEAU_HOST_REPO_PIVEAU_ALT;
 		}
 
 		if ($host) {
@@ -63,6 +72,8 @@
 			$versionMQA = getVersion($url . $mqaSuffix);
 			$versionSHACLMetadataValidation = getVersion($url . $mqaSHACLSuffix);
 		}
+
+		$suffix = '/api/v1/explore';
 
 		if ($version !== '') {
 			echo json_encode((object) array(

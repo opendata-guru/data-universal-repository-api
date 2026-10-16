@@ -46,10 +46,7 @@
 		exit;
 	}
 
-	if ('Piveau' === $link->system) {
-		include 'live-system/live-system-piveau.php';
-		liveSystemPiveau($link->url);
-	} else if ('ArcGIS' === $link->system) {
+	if ('ArcGIS' === $link->system) {
 		include 'live-system/live-system-arcgis.php';
 		liveSystemArcGIS($link->url);
 	} else if ('EntryStore' === $link->system) {

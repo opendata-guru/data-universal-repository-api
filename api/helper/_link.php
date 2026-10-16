@@ -144,7 +144,9 @@
 			$PIVEAU_REPO_DATASETS = '/api/hub/repo/datasets';
 			$PIVEAU_REPO_ = '/api/hub/repo/';
 			$PIVEAU_REPO = '/api/hub/repo';
-			$PIVEAU_HOST_SEARCH_PIVEAU = 'search.piveau.';
+			$PIVEAU_HOST_SEARCH_PIVEAU1 = 'search.piveau.';
+			$PIVEAU_HOST_SEARCH_PIVEAU2 = 'piveau-search.';
+			$PIVEAU_HOST_REPO_PIVEAU = 'piveau-repo.';
 			$PIVEAU_HOST_UI_PIVEAU = 'ui.piveau.';
 			$found = null;
 
@@ -168,7 +170,11 @@
 				$found = substr($link['path'], 0, -strlen($PIVEAU_REPO_));
 			} else if ($PIVEAU_REPO == substr($link['path'], -strlen($PIVEAU_REPO))) {
 				$found = substr($link['path'], 0, -strlen($PIVEAU_REPO));
-			} else if (str_starts_with($link['host'], $PIVEAU_HOST_SEARCH_PIVEAU)) {
+			} else if (str_starts_with($link['host'], $PIVEAU_HOST_SEARCH_PIVEAU1)) {
+				$found = '';
+			} else if (str_starts_with($link['host'], $PIVEAU_HOST_SEARCH_PIVEAU2)) {
+				$found = '';
+			} else if (str_starts_with($link['host'], $PIVEAU_HOST_REPO_PIVEAU)) {
 				$found = '';
 			} else if (str_starts_with($link['host'], $PIVEAU_HOST_UI_PIVEAU)) {
 				$found = '';
@@ -179,7 +185,7 @@
 				unset($link['query']);
 				unset($link['fragment']);
 				$url = unparse_url($link);
-				$system = 'Piveau';
+				$system = 'piveau';
 			}
 		}
 

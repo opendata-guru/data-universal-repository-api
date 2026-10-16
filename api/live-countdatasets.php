@@ -45,10 +45,7 @@
 		exit;
 	}
 
-	if ('Piveau' === $link->system) {
-		include 'live-countdatasets/live-countdatasets-piveau.php';
-		countDatasetsPiveau($link->url);
-	} else if ('ArcGIS' === $link->system) {
+	if ('ArcGIS' === $link->system) {
 		include 'live-countdatasets/live-countdatasets-arcgis.php';
 		countDatasetsArcGIS($link->url);
 	} else if ('datenadler' === $link->system) {

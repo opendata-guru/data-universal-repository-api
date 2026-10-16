@@ -8,7 +8,7 @@
 		$catalogSuffix = $path_prefix . '/catalogues';
 
 		$uri = $url . $catalogSuffix;
-		$source = get_contents($uri);
+		$source = get_contents_30sec($uri);
 
 		$list = json_decode($source);
 		if ($list) {
@@ -177,8 +177,11 @@ $data[] = $title;
 		return $data;
 	}
 
-	function liveSuppliersPiveau($url, $pid) {
+	function suppliers($url, $pid) {
+		$PIVEAU_HOST_SEARCH_PIVEAU_ALT = 'piveau-search.';
+		$PIVEAU_HOST_REPO_PIVEAU_ALT = 'piveau-repo.';
 		$PIVEAU_HOST_SEARCH_PIVEAU = 'search.piveau.';
+		$PIVEAU_HOST_REPO_PIVEAU = 'repo.piveau.';
 		$PIVEAU_HOST_UI_PIVEAU = 'ui.piveau.';
 
 		$path_prefix = '/api/hub/search';
@@ -189,6 +192,14 @@ $data[] = $title;
     		$host = substr($link['host'], strlen($PIVEAU_HOST_SEARCH_PIVEAU));
 		} else if (str_starts_with($link['host'], $PIVEAU_HOST_UI_PIVEAU)) {
     		$host = substr($link['host'], strlen($PIVEAU_HOST_UI_PIVEAU));
+		} else if (str_starts_with($link['host'], $PIVEAU_HOST_SEARCH_PIVEAU_ALT)) {
+    		$host = substr($link['host'], strlen($PIVEAU_HOST_SEARCH_PIVEAU_ALT));
+			$PIVEAU_HOST_SEARCH_PIVEAU = $PIVEAU_HOST_SEARCH_PIVEAU_ALT;
+			$PIVEAU_HOST_REPO_PIVEAU = $PIVEAU_HOST_REPO_PIVEAU_ALT;
+		} else if (str_starts_with($link['host'], $PIVEAU_HOST_REPO_PIVEAU_ALT)) {
+    		$host = substr($link['host'], strlen($PIVEAU_HOST_REPO_PIVEAU_ALT));
+			$PIVEAU_HOST_SEARCH_PIVEAU = $PIVEAU_HOST_SEARCH_PIVEAU_ALT;
+			$PIVEAU_HOST_REPO_PIVEAU = $PIVEAU_HOST_REPO_PIVEAU_ALT;
 		}
 
 		if ($host) {
