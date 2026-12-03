@@ -302,6 +302,58 @@
         ]
       }
     },
+    "/p/{pID}/l/map": {
+      "get": {
+        "summary": "Get a map of all linked data sources",
+        "description": "Get a map (in geojson format) of all linked data sources.",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/pidPathRandomParam"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Example of a successful answer",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "geoJSONSample": {
+                    "value": {
+                      "type": "FeatureCollection",
+                      "crs": {
+                        "type": "name",
+                        "properties": {
+                          "name": "urn:ogc:def:crs:EPSG::4326"
+                        }
+                      },
+                      "features": [
+                        {
+                          "type": "Feature",
+                          "geometry": {
+                            "type": "MultiPolygon",
+                            "coordinates": "..."
+                          },
+                          "geometry_name": "geom",
+                          "bbox": [
+                            11.2657,
+                            51.359,
+                            14.7657,
+                            53.5587
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "portal"
+        ]
+      }
+    },
     "/p/{pID}/count": {
       "get": {
         "summary": "Get a time series of numbers of datasets",
